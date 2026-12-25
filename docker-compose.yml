@@ -1,0 +1,18 @@
+# On-prem install:  cp .env.example .env  (set AI_GATEWAY_API_KEY, CORE_URL...)  &&  docker compose up --build
+# Claim state, audit log and page images live in the ./starr-data volume on YOUR disk: nothing is sent to a
+# hosted database. Only the model call leaves the box; point it at an in-country endpoint (see README: Data residency).
+services:
+  copilot:
+    build: .
+    ports: ["3000:3000"]
+    env_file: [.env]
+    environment:
+      EVAL_HOOK: "1"
+      STORE_DIR: /app/.data
+      FILES_DIR: /app/.data/files
+      PUBLIC_URL: ${PUBLIC_URL:-http://localhost:3000}
+    volumes:
+      - starr-data:/app/.data
+    restart: unless-stopped
+volumes:
+  starr-data:

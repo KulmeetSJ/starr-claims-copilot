@@ -1,0 +1,98 @@
+{
+ "summary": {
+  "ran_at": "2026-12-25T09:18:18.622Z",
+  "claims_run": 1,
+  "gold_scored": 1,
+  "extract_model": "pool: gemini-2.5-flash-lite, qwen3.7-flash, nova-lite",
+  "field_f1_macro": 1,
+  "field_f1": {
+   "patient_name": 1,
+   "admission_date": 1,
+   "discharge_date": 1,
+   "diagnosis": 1,
+   "total_billed": 1
+  },
+  "payable_mae_inr": 0,
+  "payable_exact": 1,
+  "payable_within_1": 1,
+  "decision_accuracy": 1,
+  "failed": 0,
+  "cost_inr_per_claim": 0.179,
+  "latency_ms_per_claim": {
+   "mean": 25679
+  },
+  "latency_ms_per_step_mean": {
+   "fetch": 8138,
+   "extract": 11754,
+   "merge": 248,
+   "core_policy": 427,
+   "categorise": 221,
+   "adjudicate": 449,
+   "explain": 1482
+  }
+ },
+ "rows": [
+  {
+   "claim_id": "CLM008",
+   "status": "ready",
+   "ms": 25679,
+   "cost_inr": 0.1787805,
+   "decision": "query",
+   "payable": 43743,
+   "claim_type": "inpatient",
+   "flags": [
+    "total_mismatch"
+   ],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 8138
+    },
+    {
+     "name": "extract",
+     "ms": 11754,
+     "costInr": 0.164356,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 248
+    },
+    {
+     "name": "core_policy",
+     "ms": 427
+    },
+    {
+     "name": "categorise",
+     "ms": 221
+    },
+    {
+     "name": "adjudicate",
+     "ms": 449
+    },
+    {
+     "name": "explain",
+     "ms": 1482
+    }
+   ],
+   "fields": {
+    "patient_name": "Arvind Rao",
+    "admission_date": "2026-11-17",
+    "discharge_date": "2026-11-22",
+    "diagnosis": "Dengue fever",
+    "total_billed": 57250
+   },
+   "gold": {
+    "decision": "query",
+    "payable": 43743,
+    "fields": {
+     "patient_name": "Arvind Rao",
+     "admission_date": "2026-11-17",
+     "discharge_date": "2026-11-22",
+     "diagnosis": "Dengue fever",
+     "total_billed": 57250
+    }
+   }
+  }
+ ]
+}

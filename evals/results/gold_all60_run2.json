@@ -1,0 +1,3274 @@
+{
+ "summary": {
+  "ran_at": "2026-12-25T10:08:32.039Z",
+  "claims_run": 60,
+  "gold_scored": 20,
+  "extract_model": "pool: gemini-2.5-flash-lite, gemini-2.5-flash, nova-lite",
+  "field_f1_macro": 0.99,
+  "field_f1": {
+   "patient_name": 1,
+   "admission_date": 1,
+   "discharge_date": 0.95,
+   "diagnosis": 1,
+   "total_billed": 1
+  },
+  "payable_mae_inr": 0,
+  "payable_exact": 20,
+  "payable_within_1": 20,
+  "decision_accuracy": 0.95,
+  "failed": 0,
+  "cost_inr_per_claim": 0.148,
+  "latency_ms_per_claim": {
+   "mean": 21055
+  },
+  "latency_ms_per_step_mean": {
+   "fetch": 6,
+   "extract": 14183,
+   "merge": 4,
+   "core_policy": 4690,
+   "categorise": 4,
+   "adjudicate": 7,
+   "explain": 2126
+  }
+ },
+ "rows": [
+  {
+   "claim_id": "CLM001",
+   "status": "ready",
+   "ms": 20318,
+   "cost_inr": 0.12999900000000003,
+   "decision": "approve",
+   "payable": 51300,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 3
+    },
+    {
+     "name": "extract",
+     "ms": 7923,
+     "costInr": 0.11973950000000003,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 1
+    },
+    {
+     "name": "core_policy",
+     "ms": 10394
+    },
+    {
+     "name": "categorise",
+     "ms": 3
+    },
+    {
+     "name": "adjudicate",
+     "ms": 26
+    },
+    {
+     "name": "explain",
+     "ms": 1964,
+     "costInr": 0.010259500000000001
+    }
+   ],
+   "fields": {
+    "patient_name": "Geeta Menon",
+    "admission_date": "2026-11-21",
+    "discharge_date": "2026-11-27",
+    "diagnosis": "Dengue fever",
+    "total_billed": 51950
+   },
+   "gold": {
+    "decision": "approve",
+    "payable": 51300,
+    "fields": {
+     "patient_name": "Geeta Menon",
+     "admission_date": "2026-11-21",
+     "discharge_date": "2026-11-27",
+     "diagnosis": "Dengue fever",
+     "total_billed": 51950
+    }
+   }
+  },
+  {
+   "claim_id": "CLM002",
+   "status": "ready",
+   "ms": 13803,
+   "cost_inr": 0.10989650000000001,
+   "decision": "partial",
+   "payable": 29900,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 6
+    },
+    {
+     "name": "extract",
+     "ms": 6054,
+     "costInr": 0.0989995,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 1
+    },
+    {
+     "name": "core_policy",
+     "ms": 6076
+    },
+    {
+     "name": "categorise",
+     "ms": 1
+    },
+    {
+     "name": "adjudicate",
+     "ms": 2
+    },
+    {
+     "name": "explain",
+     "ms": 1658,
+     "costInr": 0.010897
+    }
+   ],
+   "fields": {
+    "patient_name": "Dinesh Naidu",
+    "admission_date": "2026-10-02",
+    "discharge_date": "2026-10-04",
+    "diagnosis": "Pneumonia",
+    "total_billed": 32900
+   },
+   "gold": {
+    "decision": "partial",
+    "payable": 29900,
+    "fields": {
+     "patient_name": "Dinesh Naidu",
+     "admission_date": "2026-10-02",
+     "discharge_date": "2026-10-04",
+     "diagnosis": "Pneumonia",
+     "total_billed": 32900
+    }
+   }
+  },
+  {
+   "claim_id": "CLM003",
+   "status": "ready",
+   "ms": 13994,
+   "cost_inr": 0.1311805,
+   "decision": "partial",
+   "payable": 83767,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 7
+    },
+    {
+     "name": "extract",
+     "ms": 6896,
+     "costInr": 0.1178695,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 1
+    },
+    {
+     "name": "core_policy",
+     "ms": 5228
+    },
+    {
+     "name": "categorise",
+     "ms": 1
+    },
+    {
+     "name": "adjudicate",
+     "ms": 3
+    },
+    {
+     "name": "explain",
+     "ms": 1849,
+     "costInr": 0.013311000000000002
+    }
+   ],
+   "fields": {
+    "patient_name": "Venkat Pillai",
+    "admission_date": "2026-11-21",
+    "discharge_date": "2026-11-27",
+    "diagnosis": "Dengue fever",
+    "total_billed": 139300
+   },
+   "gold": {
+    "decision": "partial",
+    "payable": 83767,
+    "fields": {
+     "patient_name": "Venkat Pillai",
+     "admission_date": "2026-11-21",
+     "discharge_date": "2026-11-27",
+     "diagnosis": "Dengue fever",
+     "total_billed": 139300
+    }
+   }
+  },
+  {
+   "claim_id": "CLM004",
+   "status": "ready",
+   "ms": 9651,
+   "cost_inr": 0.0967385,
+   "decision": "approve",
+   "payable": 35700,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 3
+    },
+    {
+     "name": "extract",
+     "ms": 5868,
+     "costInr": 0.08670850000000001,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 0
+    },
+    {
+     "name": "core_policy",
+     "ms": 2709
+    },
+    {
+     "name": "categorise",
+     "ms": 1
+    },
+    {
+     "name": "adjudicate",
+     "ms": 2
+    },
+    {
+     "name": "explain",
+     "ms": 1060,
+     "costInr": 0.010029999999999999
+    }
+   ],
+   "fields": {
+    "patient_name": "Lalitha Bhatt",
+    "admission_date": "2026-10-04",
+    "discharge_date": "2026-10-07",
+    "diagnosis": "Typhoid fever",
+    "total_billed": 35950
+   },
+   "gold": {
+    "decision": "approve",
+    "payable": 35700,
+    "fields": {
+     "patient_name": "Lalitha Bhatt",
+     "admission_date": "2026-10-04",
+     "discharge_date": "2026-10-07",
+     "diagnosis": "Typhoid fever",
+     "total_billed": 35950
+    }
+   }
+  },
+  {
+   "claim_id": "CLM005",
+   "status": "ready",
+   "ms": 13910,
+   "cost_inr": 0.11645000000000001,
+   "decision": "partial",
+   "payable": 33733,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 4
+    },
+    {
+     "name": "extract",
+     "ms": 5972,
+     "costInr": 0.10401450000000001,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 0
+    },
+    {
+     "name": "core_policy",
+     "ms": 6155
+    },
+    {
+     "name": "categorise",
+     "ms": 1
+    },
+    {
+     "name": "adjudicate",
+     "ms": 2
+    },
+    {
+     "name": "explain",
+     "ms": 1765,
+     "costInr": 0.0124355
+    }
+   ],
+   "fields": {
+    "patient_name": "Mohan Joshi",
+    "admission_date": "2026-10-04",
+    "discharge_date": "2026-10-07",
+    "diagnosis": "Pneumonia",
+    "total_billed": 53200
+   },
+   "gold": {
+    "decision": "partial",
+    "payable": 33733,
+    "fields": {
+     "patient_name": "Mohan Joshi",
+     "admission_date": "2026-10-04",
+     "discharge_date": "2026-10-07",
+     "diagnosis": "Pneumonia",
+     "total_billed": 53200
+    }
+   }
+  },
+  {
+   "claim_id": "CLM006",
+   "status": "ready",
+   "ms": 12621,
+   "cost_inr": 0.09724000000000001,
+   "decision": "approve",
+   "payable": 84400,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 4
+    },
+    {
+     "name": "extract",
+     "ms": 5814,
+     "costInr": 0.0872865,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 1
+    },
+    {
+     "name": "core_policy",
+     "ms": 4965
+    },
+    {
+     "name": "categorise",
+     "ms": 1
+    },
+    {
+     "name": "adjudicate",
+     "ms": 3
+    },
+    {
+     "name": "explain",
+     "ms": 1823,
+     "costInr": 0.0099535
+    }
+   ],
+   "fields": {
+    "patient_name": "Anita Iyer",
+    "admission_date": "2026-11-05",
+    "discharge_date": "2026-11-07",
+    "diagnosis": "Acute appendicitis",
+    "total_billed": 85600
+   },
+   "gold": {
+    "decision": "approve",
+    "payable": 84400,
+    "fields": {
+     "patient_name": "Anita Iyer",
+     "admission_date": "2026-11-05",
+     "discharge_date": "2026-11-07",
+     "diagnosis": "Acute appendicitis",
+     "total_billed": 85600
+    }
+   }
+  },
+  {
+   "claim_id": "CLM007",
+   "status": "ready",
+   "ms": 12142,
+   "cost_inr": 0.153459,
+   "decision": "approve",
+   "payable": 83900,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 6
+    },
+    {
+     "name": "extract",
+     "ms": 8773,
+     "costInr": 0.1433695,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 2
+    },
+    {
+     "name": "core_policy",
+     "ms": 2317
+    },
+    {
+     "name": "categorise",
+     "ms": 2
+    },
+    {
+     "name": "adjudicate",
+     "ms": 3
+    },
+    {
+     "name": "explain",
+     "ms": 1026,
+     "costInr": 0.0100895
+    }
+   ],
+   "fields": {
+    "patient_name": "Naveen Iyer",
+    "admission_date": "2026-10-14",
+    "discharge_date": "2026-10-20",
+    "diagnosis": "Pneumonia",
+    "total_billed": 84900
+   },
+   "gold": {
+    "decision": "approve",
+    "payable": 83900,
+    "fields": {
+     "patient_name": "Naveen Iyer",
+     "admission_date": "2026-10-14",
+     "discharge_date": "2026-10-20",
+     "diagnosis": "Pneumonia",
+     "total_billed": 84900
+    }
+   }
+  },
+  {
+   "claim_id": "CLM008",
+   "status": "ready",
+   "ms": 68578,
+   "cost_inr": 0.1727455,
+   "decision": "query",
+   "payable": 43743,
+   "claim_type": "inpatient",
+   "flags": [
+    "total_mismatch"
+   ],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 60909,
+     "costInr": 0.159443,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 1
+    },
+    {
+     "name": "core_policy",
+     "ms": 5958
+    },
+    {
+     "name": "categorise",
+     "ms": 1
+    },
+    {
+     "name": "adjudicate",
+     "ms": 4
+    },
+    {
+     "name": "explain",
+     "ms": 1683,
+     "costInr": 0.0133025
+    }
+   ],
+   "fields": {
+    "patient_name": "Arvind Rao",
+    "admission_date": "2026-11-17",
+    "discharge_date": "2026-11-22",
+    "diagnosis": "Dengue fever",
+    "total_billed": 57250
+   },
+   "gold": {
+    "decision": "query",
+    "payable": 43743,
+    "fields": {
+     "patient_name": "Arvind Rao",
+     "admission_date": "2026-11-17",
+     "discharge_date": "2026-11-22",
+     "diagnosis": "Dengue fever",
+     "total_billed": 57250
+    }
+   }
+  },
+  {
+   "claim_id": "CLM009",
+   "status": "ready",
+   "ms": 17174,
+   "cost_inr": 0.157981,
+   "decision": "partial",
+   "payable": 100080,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 7
+    },
+    {
+     "name": "extract",
+     "ms": 10095,
+     "costInr": 0.14598750000000002,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 4
+    },
+    {
+     "name": "core_policy",
+     "ms": 5556
+    },
+    {
+     "name": "categorise",
+     "ms": 1
+    },
+    {
+     "name": "adjudicate",
+     "ms": 2
+    },
+    {
+     "name": "explain",
+     "ms": 1494,
+     "costInr": 0.011993499999999999
+    }
+   ],
+   "fields": {
+    "patient_name": "Arvind Chauhan",
+    "admission_date": "2026-10-22",
+    "discharge_date": "2026-10-28",
+    "diagnosis": "Fracture of radius",
+    "total_billed": 125700
+   },
+   "gold": {
+    "decision": "partial",
+    "payable": 100080,
+    "fields": {
+     "patient_name": "Arvind Chauhan",
+     "admission_date": "2026-10-22",
+     "discharge_date": "2026-10-28",
+     "diagnosis": "Fracture of radius",
+     "total_billed": 125700
+    }
+   }
+  },
+  {
+   "claim_id": "CLM010",
+   "status": "ready",
+   "ms": 11164,
+   "cost_inr": 0.12025800000000002,
+   "decision": "partial",
+   "payable": 44145,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 3
+    },
+    {
+     "name": "extract",
+     "ms": 7077,
+     "costInr": 0.10789050000000001,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 1
+    },
+    {
+     "name": "core_policy",
+     "ms": 3033
+    },
+    {
+     "name": "categorise",
+     "ms": 2
+    },
+    {
+     "name": "adjudicate",
+     "ms": 4
+    },
+    {
+     "name": "explain",
+     "ms": 1028,
+     "costInr": 0.012367500000000002
+    }
+   ],
+   "fields": {
+    "patient_name": "Anita Das",
+    "admission_date": "2026-10-14",
+    "discharge_date": "2026-10-18",
+    "diagnosis": "Typhoid fever",
+    "total_billed": 68100
+   },
+   "gold": {
+    "decision": "partial",
+    "payable": 44145,
+    "fields": {
+     "patient_name": "Anita Das",
+     "admission_date": "2026-10-14",
+     "discharge_date": "2026-10-18",
+     "diagnosis": "Typhoid fever",
+     "total_billed": 68100
+    }
+   }
+  },
+  {
+   "claim_id": "CLM011",
+   "status": "ready",
+   "ms": 11823,
+   "cost_inr": 0.12948900000000002,
+   "decision": "query",
+   "payable": 114500,
+   "claim_type": "inpatient",
+   "flags": [
+    "name_age_mismatch"
+   ],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 6
+    },
+    {
+     "name": "extract",
+     "ms": 6986,
+     "costInr": 0.11725750000000003,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 3
+    },
+    {
+     "name": "core_policy",
+     "ms": 3638
+    },
+    {
+     "name": "categorise",
+     "ms": 2
+    },
+    {
+     "name": "adjudicate",
+     "ms": 6
+    },
+    {
+     "name": "explain",
+     "ms": 1163,
+     "costInr": 0.0122315
+    }
+   ],
+   "fields": {
+    "patient_name": "Shobha Kulkarni",
+    "admission_date": "2026-10-25",
+    "discharge_date": "2026-10-28",
+    "diagnosis": "Acute appendicitis",
+    "total_billed": 114750
+   },
+   "gold": {
+    "decision": "approve",
+    "payable": 114500,
+    "fields": {
+     "patient_name": "Shobha Kulkarni",
+     "admission_date": "2026-10-25",
+     "discharge_date": "2026-10-28",
+     "diagnosis": "Acute appendicitis",
+     "total_billed": 114750
+    }
+   }
+  },
+  {
+   "claim_id": "CLM012",
+   "status": "ready",
+   "ms": 15509,
+   "cost_inr": 0.14229850000000002,
+   "decision": "partial",
+   "payable": 40000,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 4
+    },
+    {
+     "name": "extract",
+     "ms": 7866,
+     "costInr": 0.12983750000000002,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 3
+    },
+    {
+     "name": "core_policy",
+     "ms": 5736
+    },
+    {
+     "name": "categorise",
+     "ms": 1
+    },
+    {
+     "name": "adjudicate",
+     "ms": 5
+    },
+    {
+     "name": "explain",
+     "ms": 1873,
+     "costInr": 0.012461000000000002
+    }
+   ],
+   "fields": {
+    "patient_name": "Prakash Bhatt",
+    "admission_date": "2026-10-08",
+    "discharge_date": "2026-10-09",
+    "diagnosis": "Cataract",
+    "total_billed": 107800
+   },
+   "gold": {
+    "decision": "partial",
+    "payable": 40000,
+    "fields": {
+     "patient_name": "Prakash Bhatt",
+     "admission_date": "2026-10-08",
+     "discharge_date": "2026-10-09",
+     "diagnosis": "Cataract",
+     "total_billed": 107800
+    }
+   }
+  },
+  {
+   "claim_id": "CLM013",
+   "status": "ready",
+   "ms": 12878,
+   "cost_inr": 0.14537550000000002,
+   "decision": "partial",
+   "payable": 24000,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 6
+    },
+    {
+     "name": "extract",
+     "ms": 7905,
+     "costInr": 0.13177550000000002,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 1
+    },
+    {
+     "name": "core_policy",
+     "ms": 3886
+    },
+    {
+     "name": "categorise",
+     "ms": 3
+    },
+    {
+     "name": "adjudicate",
+     "ms": 4
+    },
+    {
+     "name": "explain",
+     "ms": 1060,
+     "costInr": 0.013600000000000001
+    }
+   ],
+   "fields": {
+    "patient_name": "Naveen Joshi",
+    "admission_date": "2026-11-15",
+    "discharge_date": "2026-11-16",
+    "diagnosis": "Cataract",
+    "total_billed": 84500
+   },
+   "gold": {
+    "decision": "partial",
+    "payable": 24000,
+    "fields": {
+     "patient_name": "Naveen Joshi",
+     "admission_date": "2026-11-15",
+     "discharge_date": "2026-11-16",
+     "diagnosis": "Cataract",
+     "total_billed": 84500
+    }
+   }
+  },
+  {
+   "claim_id": "CLM014",
+   "status": "ready",
+   "ms": 116212,
+   "cost_inr": 0.11423150000000003,
+   "decision": "partial",
+   "payable": 56080,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 3
+    },
+    {
+     "name": "extract",
+     "ms": 104086,
+     "costInr": 0.10228050000000002,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 3
+    },
+    {
+     "name": "core_policy",
+     "ms": 10432
+    },
+    {
+     "name": "categorise",
+     "ms": 3
+    },
+    {
+     "name": "adjudicate",
+     "ms": 5
+    },
+    {
+     "name": "explain",
+     "ms": 1655,
+     "costInr": 0.011951000000000003
+    }
+   ],
+   "fields": {
+    "patient_name": "Geeta Saxena",
+    "admission_date": "2026-11-21",
+    "discharge_date": "2026-11-27",
+    "diagnosis": "Pneumonia",
+    "total_billed": 70500
+   },
+   "gold": {
+    "decision": "partial",
+    "payable": 56080,
+    "fields": {
+     "patient_name": "Geeta Saxena",
+     "admission_date": "2026-11-21",
+     "discharge_date": "2026-11-27",
+     "diagnosis": "Pneumonia",
+     "total_billed": 70500
+    }
+   }
+  },
+  {
+   "claim_id": "CLM015",
+   "status": "ready",
+   "ms": 13229,
+   "cost_inr": 0.13071300000000002,
+   "decision": "partial",
+   "payable": 59845,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 8535,
+     "costInr": 0.11742750000000002,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 2
+    },
+    {
+     "name": "core_policy",
+     "ms": 3582
+    },
+    {
+     "name": "categorise",
+     "ms": 3
+    },
+    {
+     "name": "adjudicate",
+     "ms": 5
+    },
+    {
+     "name": "explain",
+     "ms": 1072,
+     "costInr": 0.0132855
+    }
+   ],
+   "fields": {
+    "patient_name": "Kavita Saxena",
+    "admission_date": "2026-11-24",
+    "discharge_date": "2026-11-28",
+    "diagnosis": "Dengue fever",
+    "total_billed": 97000
+   },
+   "gold": {
+    "decision": "partial",
+    "payable": 59845,
+    "fields": {
+     "patient_name": "Kavita Saxena",
+     "admission_date": "2026-11-24",
+     "discharge_date": "2026-11-28",
+     "diagnosis": "Dengue fever",
+     "total_billed": 97000
+    }
+   }
+  },
+  {
+   "claim_id": "CLM016",
+   "status": "ready",
+   "ms": 14730,
+   "cost_inr": 0.1874335,
+   "decision": "query",
+   "payable": 40000,
+   "claim_type": "inpatient",
+   "flags": [
+    "impossible_dates"
+   ],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 11216,
+     "costInr": 0.172125,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 2
+    },
+    {
+     "name": "core_policy",
+     "ms": 2383
+    },
+    {
+     "name": "categorise",
+     "ms": 3
+    },
+    {
+     "name": "adjudicate",
+     "ms": 4
+    },
+    {
+     "name": "explain",
+     "ms": 1097,
+     "costInr": 0.015308500000000001
+    }
+   ],
+   "fields": {
+    "patient_name": "Anita Bhatt",
+    "admission_date": "2026-10-16",
+    "discharge_date": "2026-10-14",
+    "diagnosis": "Cataract",
+    "total_billed": 139250
+   },
+   "gold": {
+    "decision": "query",
+    "payable": 40000,
+    "fields": {
+     "patient_name": "Anita Bhatt",
+     "admission_date": "2026-10-16",
+     "discharge_date": "2026-10-17",
+     "diagnosis": "Cataract",
+     "total_billed": 139250
+    }
+   }
+  },
+  {
+   "claim_id": "CLM017",
+   "status": "ready",
+   "ms": 8741,
+   "cost_inr": 0.1099815,
+   "decision": "approve",
+   "payable": 131400,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 5307,
+     "costInr": 0.09976449999999999,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 3
+    },
+    {
+     "name": "core_policy",
+     "ms": 2457
+    },
+    {
+     "name": "categorise",
+     "ms": 1
+    },
+    {
+     "name": "adjudicate",
+     "ms": 2
+    },
+    {
+     "name": "explain",
+     "ms": 943,
+     "costInr": 0.010217000000000002
+    }
+   ],
+   "fields": {
+    "patient_name": "Prakash Saxena",
+    "admission_date": "2026-10-31",
+    "discharge_date": "2026-11-03",
+    "diagnosis": "Fracture of radius",
+    "total_billed": 133450
+   },
+   "gold": {
+    "decision": "approve",
+    "payable": 131400,
+    "fields": {
+     "patient_name": "Prakash Saxena",
+     "admission_date": "2026-10-31",
+     "discharge_date": "2026-11-03",
+     "diagnosis": "Fracture of radius",
+     "total_billed": 133450
+    }
+   }
+  },
+  {
+   "claim_id": "CLM018",
+   "status": "ready",
+   "ms": 12179,
+   "cost_inr": 0.116365,
+   "decision": "partial",
+   "payable": 24000,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 5663,
+     "costInr": 0.1027225,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 3
+    },
+    {
+     "name": "core_policy",
+     "ms": 4805
+    },
+    {
+     "name": "categorise",
+     "ms": 4
+    },
+    {
+     "name": "adjudicate",
+     "ms": 6
+    },
+    {
+     "name": "explain",
+     "ms": 1677,
+     "costInr": 0.0136425
+    }
+   ],
+   "fields": {
+    "patient_name": "Lalitha Joshi",
+    "admission_date": "2026-11-19",
+    "discharge_date": "2026-11-20",
+    "diagnosis": "Cataract",
+    "total_billed": 110300
+   },
+   "gold": {
+    "decision": "partial",
+    "payable": 24000,
+    "fields": {
+     "patient_name": "Lalitha Joshi",
+     "admission_date": "2026-11-19",
+     "discharge_date": "2026-11-20",
+     "diagnosis": "Cataract",
+     "total_billed": 110300
+    }
+   }
+  },
+  {
+   "claim_id": "CLM019",
+   "status": "ready",
+   "ms": 13139,
+   "cost_inr": 0.17075649999999998,
+   "decision": "partial",
+   "payable": 33522,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 8334,
+     "costInr": 0.1570885,
+     "note": "6 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 2
+    },
+    {
+     "name": "core_policy",
+     "ms": 3410
+    },
+    {
+     "name": "categorise",
+     "ms": 4
+    },
+    {
+     "name": "adjudicate",
+     "ms": 9
+    },
+    {
+     "name": "explain",
+     "ms": 1345,
+     "costInr": 0.013668
+    }
+   ],
+   "fields": {
+    "patient_name": "Anita Joshi",
+    "admission_date": "2026-11-15",
+    "discharge_date": "2026-11-17",
+    "diagnosis": "Pneumonia",
+    "total_billed": 45150
+   },
+   "gold": {
+    "decision": "partial",
+    "payable": 33522,
+    "fields": {
+     "patient_name": "Anita Joshi",
+     "admission_date": "2026-11-15",
+     "discharge_date": "2026-11-17",
+     "diagnosis": "Pneumonia",
+     "total_billed": 45150
+    }
+   }
+  },
+  {
+   "claim_id": "CLM020",
+   "status": "ready",
+   "ms": 13327,
+   "cost_inr": 0.1529405,
+   "decision": "partial",
+   "payable": 35000,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 7168,
+     "costInr": 0.14204350000000002,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 3
+    },
+    {
+     "name": "core_policy",
+     "ms": 4673
+    },
+    {
+     "name": "categorise",
+     "ms": 2
+    },
+    {
+     "name": "adjudicate",
+     "ms": 3
+    },
+    {
+     "name": "explain",
+     "ms": 1446,
+     "costInr": 0.010897
+    }
+   ],
+   "fields": {
+    "patient_name": "Naveen Das",
+    "admission_date": "2026-11-02",
+    "discharge_date": "2026-11-03",
+    "diagnosis": "Cataract",
+    "total_billed": 97000
+   },
+   "gold": {
+    "decision": "partial",
+    "payable": 35000,
+    "fields": {
+     "patient_name": "Naveen Das",
+     "admission_date": "2026-11-02",
+     "discharge_date": "2026-11-03",
+     "diagnosis": "Cataract",
+     "total_billed": 97000
+    }
+   }
+  },
+  {
+   "claim_id": "CLM021",
+   "status": "ready",
+   "ms": 13503,
+   "cost_inr": 0.131478,
+   "decision": "partial",
+   "payable": 99478,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 6
+    },
+    {
+     "name": "extract",
+     "ms": 6467,
+     "costInr": 0.1195355,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 4
+    },
+    {
+     "name": "core_policy",
+     "ms": 5459
+    },
+    {
+     "name": "categorise",
+     "ms": 5
+    },
+    {
+     "name": "adjudicate",
+     "ms": 6
+    },
+    {
+     "name": "explain",
+     "ms": 1538,
+     "costInr": 0.0119425
+    }
+   ],
+   "fields": {
+    "patient_name": "Naveen Menon",
+    "admission_date": "2026-11-07",
+    "discharge_date": "2026-11-11",
+    "diagnosis": "Fracture of radius",
+    "total_billed": 143800
+   }
+  },
+  {
+   "claim_id": "CLM022",
+   "status": "ready",
+   "ms": 12585,
+   "cost_inr": 0.12019,
+   "decision": "approve",
+   "payable": 96800,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 4
+    },
+    {
+     "name": "extract",
+     "ms": 7141,
+     "costInr": 0.1097265,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 3
+    },
+    {
+     "name": "core_policy",
+     "ms": 2095
+    },
+    {
+     "name": "categorise",
+     "ms": 4
+    },
+    {
+     "name": "adjudicate",
+     "ms": 8
+    },
+    {
+     "name": "explain",
+     "ms": 3300,
+     "costInr": 0.0104635
+    }
+   ],
+   "fields": {
+    "patient_name": "Ramesh Iyer",
+    "admission_date": "2026-11-05",
+    "discharge_date": "2026-11-11",
+    "diagnosis": "Typhoid fever",
+    "total_billed": 97400
+   }
+  },
+  {
+   "claim_id": "CLM023",
+   "status": "ready",
+   "ms": 11105,
+   "cost_inr": 0.10932700000000001,
+   "decision": "query",
+   "payable": 36200,
+   "claim_type": "inpatient",
+   "flags": [
+    "name_age_mismatch"
+   ],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 6566,
+     "costInr": 0.0968235,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 4
+    },
+    {
+     "name": "core_policy",
+     "ms": 3296
+    },
+    {
+     "name": "categorise",
+     "ms": 5
+    },
+    {
+     "name": "adjudicate",
+     "ms": 7
+    },
+    {
+     "name": "explain",
+     "ms": 1197,
+     "costInr": 0.012503500000000002
+    }
+   ],
+   "fields": {
+    "patient_name": "Rekha Rao",
+    "admission_date": "2026-10-05",
+    "discharge_date": "2026-10-09",
+    "diagnosis": "Typhoid fever",
+    "total_billed": 38000
+   }
+  },
+  {
+   "claim_id": "CLM024",
+   "status": "ready",
+   "ms": 19968,
+   "cost_inr": 0.1328125,
+   "decision": "approve",
+   "payable": 109500,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 6
+    },
+    {
+     "name": "extract",
+     "ms": 7905,
+     "costInr": 0.12140550000000001,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 4
+    },
+    {
+     "name": "core_policy",
+     "ms": 10311
+    },
+    {
+     "name": "categorise",
+     "ms": 4
+    },
+    {
+     "name": "adjudicate",
+     "ms": 8
+    },
+    {
+     "name": "explain",
+     "ms": 1699,
+     "costInr": 0.011407
+    }
+   ],
+   "fields": {
+    "patient_name": "Mohan Pillai",
+    "admission_date": "2026-10-06",
+    "discharge_date": "2026-10-10",
+    "diagnosis": "Acute appendicitis",
+    "total_billed": 110700
+   }
+  },
+  {
+   "claim_id": "CLM025",
+   "status": "ready",
+   "ms": 11477,
+   "cost_inr": 0.13960400000000003,
+   "decision": "partial",
+   "payable": 43920,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 6
+    },
+    {
+     "name": "extract",
+     "ms": 7295,
+     "costInr": 0.12742350000000002,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 5
+    },
+    {
+     "name": "core_policy",
+     "ms": 3159
+    },
+    {
+     "name": "categorise",
+     "ms": 4
+    },
+    {
+     "name": "adjudicate",
+     "ms": 6
+    },
+    {
+     "name": "explain",
+     "ms": 972,
+     "costInr": 0.0121805
+    }
+   ],
+   "fields": {
+    "patient_name": "Arvind Naidu",
+    "admission_date": "2026-11-17",
+    "discharge_date": "2026-11-23",
+    "diagnosis": "Dengue fever",
+    "total_billed": 56750
+   }
+  },
+  {
+   "claim_id": "CLM026",
+   "status": "ready",
+   "ms": 18590,
+   "cost_inr": 0.14434700000000006,
+   "decision": "approve",
+   "payable": 97700,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 6
+    },
+    {
+     "name": "extract",
+     "ms": 8657,
+     "costInr": 0.13418950000000004,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 4
+    },
+    {
+     "name": "core_policy",
+     "ms": 8292
+    },
+    {
+     "name": "categorise",
+     "ms": 4
+    },
+    {
+     "name": "adjudicate",
+     "ms": 8
+    },
+    {
+     "name": "explain",
+     "ms": 1584,
+     "costInr": 0.0101575
+    }
+   ],
+   "fields": {
+    "patient_name": "Naveen Menon",
+    "admission_date": "2026-10-11",
+    "discharge_date": "2026-10-14",
+    "diagnosis": "Kidney stones",
+    "total_billed": 98900
+   }
+  },
+  {
+   "claim_id": "CLM027",
+   "status": "ready",
+   "ms": 10872,
+   "cost_inr": 0.1263525,
+   "decision": "partial",
+   "payable": 40000,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 7587,
+     "costInr": 0.11446950000000002,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 6
+    },
+    {
+     "name": "core_policy",
+     "ms": 2140
+    },
+    {
+     "name": "categorise",
+     "ms": 3
+    },
+    {
+     "name": "adjudicate",
+     "ms": 5
+    },
+    {
+     "name": "explain",
+     "ms": 1093,
+     "costInr": 0.011883000000000001
+    }
+   ],
+   "fields": {
+    "patient_name": "Lalitha Saxena",
+    "admission_date": "2026-10-11",
+    "discharge_date": "2026-10-12",
+    "diagnosis": "Cataract",
+    "total_billed": 110000
+   }
+  },
+  {
+   "claim_id": "CLM028",
+   "status": "ready",
+   "ms": 12924,
+   "cost_inr": 0.13975700000000002,
+   "decision": "partial",
+   "payable": 35000,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 6
+    },
+    {
+     "name": "extract",
+     "ms": 6819,
+     "costInr": 0.12813750000000002,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 5
+    },
+    {
+     "name": "core_policy",
+     "ms": 4389
+    },
+    {
+     "name": "categorise",
+     "ms": 4
+    },
+    {
+     "name": "adjudicate",
+     "ms": 6
+    },
+    {
+     "name": "explain",
+     "ms": 1657,
+     "costInr": 0.011619500000000001
+    }
+   ],
+   "fields": {
+    "patient_name": "Arvind Menon",
+    "admission_date": "2026-10-30",
+    "discharge_date": "2026-10-31",
+    "diagnosis": "Cataract",
+    "total_billed": 103700
+   }
+  },
+  {
+   "claim_id": "CLM029",
+   "status": "ready",
+   "ms": 18649,
+   "cost_inr": 0.20296300000000003,
+   "decision": "reject",
+   "payable": 0,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 12355,
+     "costInr": 0.19108000000000003,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 5
+    },
+    {
+     "name": "core_policy",
+     "ms": 4628
+    },
+    {
+     "name": "categorise",
+     "ms": 4
+    },
+    {
+     "name": "adjudicate",
+     "ms": 7
+    },
+    {
+     "name": "explain",
+     "ms": 1620,
+     "costInr": 0.011883000000000001
+    }
+   ],
+   "fields": {
+    "patient_name": "Geeta Das",
+    "admission_date": "2026-10-23",
+    "discharge_date": "2026-10-26",
+    "diagnosis": "Kidney stones",
+    "total_billed": 107000
+   }
+  },
+  {
+   "claim_id": "CLM030",
+   "status": "ready",
+   "ms": 10942,
+   "cost_inr": 0.12927650000000002,
+   "decision": "reject",
+   "payable": 0,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 6322,
+     "costInr": 0.11851550000000002,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 5
+    },
+    {
+     "name": "core_policy",
+     "ms": 3710
+    },
+    {
+     "name": "categorise",
+     "ms": 2
+    },
+    {
+     "name": "adjudicate",
+     "ms": 4
+    },
+    {
+     "name": "explain",
+     "ms": 859,
+     "costInr": 0.010761000000000001
+    }
+   ],
+   "fields": {
+    "patient_name": "Rekha Pillai",
+    "admission_date": "2026-11-23",
+    "discharge_date": "2026-11-24",
+    "diagnosis": "Cataract",
+    "total_billed": 103000
+   }
+  },
+  {
+   "claim_id": "CLM031",
+   "status": "ready",
+   "ms": 10890,
+   "cost_inr": 0.13945100000000002,
+   "decision": "partial",
+   "payable": 85600,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 6781,
+     "costInr": 0.1275255,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 6
+    },
+    {
+     "name": "core_policy",
+     "ms": 2901
+    },
+    {
+     "name": "categorise",
+     "ms": 6
+    },
+    {
+     "name": "adjudicate",
+     "ms": 9
+    },
+    {
+     "name": "explain",
+     "ms": 1144,
+     "costInr": 0.011925500000000002
+    }
+   ],
+   "fields": {
+    "patient_name": "Mohan Das",
+    "admission_date": "2026-10-15",
+    "discharge_date": "2026-10-20",
+    "diagnosis": "Kidney stones",
+    "total_billed": 107400
+   }
+  },
+  {
+   "claim_id": "CLM032",
+   "status": "ready",
+   "ms": 76440,
+   "cost_inr": 0.299846,
+   "decision": "query",
+   "payable": 35700,
+   "claim_type": "inpatient",
+   "flags": [
+    "duplicate_bill"
+   ],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 7
+    },
+    {
+     "name": "extract",
+     "ms": 74835,
+     "costInr": 0.2890935,
+     "note": "6 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 5
+    },
+    {
+     "name": "core_policy",
+     "ms": 5
+    },
+    {
+     "name": "categorise",
+     "ms": 4
+    },
+    {
+     "name": "adjudicate",
+     "ms": 4
+    },
+    {
+     "name": "explain",
+     "ms": 1541,
+     "costInr": 0.010752500000000002
+    }
+   ],
+   "fields": {
+    "patient_name": "Lalitha Bhatt",
+    "admission_date": "2026-10-04",
+    "discharge_date": "2026-10-07",
+    "diagnosis": "Typhoid fever",
+    "total_billed": 35950
+   }
+  },
+  {
+   "claim_id": "CLM033",
+   "status": "ready",
+   "ms": 26803,
+   "cost_inr": 0.300475,
+   "decision": "approve",
+   "payable": 125200,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 6
+    },
+    {
+     "name": "extract",
+     "ms": 18602,
+     "costInr": 0.2904365,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 5
+    },
+    {
+     "name": "core_policy",
+     "ms": 6690
+    },
+    {
+     "name": "categorise",
+     "ms": 5
+    },
+    {
+     "name": "adjudicate",
+     "ms": 8
+    },
+    {
+     "name": "explain",
+     "ms": 1450,
+     "costInr": 0.0100385
+    }
+   ],
+   "fields": {
+    "patient_name": "Rekha Naidu",
+    "admission_date": "2026-11-08",
+    "discharge_date": "2026-11-13",
+    "diagnosis": "Inguinal hernia",
+    "total_billed": 126800
+   }
+  },
+  {
+   "claim_id": "CLM034",
+   "status": "ready",
+   "ms": 13663,
+   "cost_inr": 0.179656,
+   "decision": "partial",
+   "payable": 43743,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 6
+    },
+    {
+     "name": "extract",
+     "ms": 9678,
+     "costInr": 0.16739900000000002,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 5
+    },
+    {
+     "name": "core_policy",
+     "ms": 2446
+    },
+    {
+     "name": "categorise",
+     "ms": 6
+    },
+    {
+     "name": "adjudicate",
+     "ms": 10
+    },
+    {
+     "name": "explain",
+     "ms": 1475,
+     "costInr": 0.012257
+    }
+   ],
+   "fields": {
+    "patient_name": "Geeta Chauhan",
+    "admission_date": "2026-10-06",
+    "discharge_date": "2026-10-11",
+    "diagnosis": "Typhoid fever",
+    "total_billed": 52850
+   }
+  },
+  {
+   "claim_id": "CLM035",
+   "status": "ready",
+   "ms": 14142,
+   "cost_inr": 0.13598300000000002,
+   "decision": "query",
+   "payable": 87738,
+   "claim_type": "inpatient",
+   "flags": [
+    "impossible_dates"
+   ],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 6
+    },
+    {
+     "name": "extract",
+     "ms": 7052,
+     "costInr": 0.12160950000000002,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 5
+    },
+    {
+     "name": "core_policy",
+     "ms": 5210
+    },
+    {
+     "name": "categorise",
+     "ms": 5
+    },
+    {
+     "name": "adjudicate",
+     "ms": 8
+    },
+    {
+     "name": "explain",
+     "ms": 1814,
+     "costInr": 0.0143735
+    }
+   ],
+   "fields": {
+    "patient_name": "Venkat Iyer",
+    "admission_date": "2026-11-10",
+    "discharge_date": "2026-11-16",
+    "diagnosis": "Inguinal hernia",
+    "total_billed": 143350
+   }
+  },
+  {
+   "claim_id": "CLM036",
+   "status": "ready",
+   "ms": 24270,
+   "cost_inr": 0.17310250000000002,
+   "decision": "approve",
+   "payable": 94900,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 7
+    },
+    {
+     "name": "extract",
+     "ms": 17152,
+     "costInr": 0.16332750000000001,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 4
+    },
+    {
+     "name": "core_policy",
+     "ms": 5004
+    },
+    {
+     "name": "categorise",
+     "ms": 5
+    },
+    {
+     "name": "adjudicate",
+     "ms": 8
+    },
+    {
+     "name": "explain",
+     "ms": 2048,
+     "costInr": 0.009775
+    }
+   ],
+   "fields": {
+    "patient_name": "Prakash Bhatt",
+    "admission_date": "2026-10-06",
+    "discharge_date": "2026-10-08",
+    "diagnosis": "Kidney stones",
+    "total_billed": 95750
+   }
+  },
+  {
+   "claim_id": "CLM037",
+   "status": "ready",
+   "ms": 16541,
+   "cost_inr": 0.119085,
+   "decision": "reject",
+   "payable": 0,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 7029,
+     "costInr": 0.1079075,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 6
+    },
+    {
+     "name": "core_policy",
+     "ms": 5719
+    },
+    {
+     "name": "categorise",
+     "ms": 6
+    },
+    {
+     "name": "adjudicate",
+     "ms": 9
+    },
+    {
+     "name": "explain",
+     "ms": 3724,
+     "costInr": 0.0111775
+    }
+   ],
+   "fields": {
+    "patient_name": "Naveen Menon",
+    "admission_date": "2026-11-10",
+    "discharge_date": "2026-11-15",
+    "diagnosis": "Inguinal hernia",
+    "total_billed": 76550
+   }
+  },
+  {
+   "claim_id": "CLM038",
+   "status": "ready",
+   "ms": 15867,
+   "cost_inr": 0.14155900000000002,
+   "decision": "reject",
+   "payable": 0,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 7924,
+     "costInr": 0.13070450000000003,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 5
+    },
+    {
+     "name": "core_policy",
+     "ms": 5874
+    },
+    {
+     "name": "categorise",
+     "ms": 5
+    },
+    {
+     "name": "adjudicate",
+     "ms": 6
+    },
+    {
+     "name": "explain",
+     "ms": 2008,
+     "costInr": 0.010854500000000001
+    }
+   ],
+   "fields": {
+    "patient_name": "Mohan Agarwal",
+    "admission_date": "2026-10-15",
+    "discharge_date": "2026-10-16",
+    "diagnosis": "Cataract",
+    "total_billed": 117900
+   }
+  },
+  {
+   "claim_id": "CLM039",
+   "status": "ready",
+   "ms": 12213,
+   "cost_inr": 0.11870250000000002,
+   "decision": "approve",
+   "payable": 123000,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 6
+    },
+    {
+     "name": "extract",
+     "ms": 7117,
+     "costInr": 0.10828150000000002,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 7
+    },
+    {
+     "name": "core_policy",
+     "ms": 3691
+    },
+    {
+     "name": "categorise",
+     "ms": 6
+    },
+    {
+     "name": "adjudicate",
+     "ms": 8
+    },
+    {
+     "name": "explain",
+     "ms": 1334,
+     "costInr": 0.010421
+    }
+   ],
+   "fields": {
+    "patient_name": "Lalitha Chauhan",
+    "admission_date": "2026-11-25",
+    "discharge_date": "2026-11-30",
+    "diagnosis": "Fracture of radius",
+    "total_billed": 124600
+   }
+  },
+  {
+   "claim_id": "CLM040",
+   "status": "ready",
+   "ms": 15771,
+   "cost_inr": 0.1690395,
+   "decision": "reject",
+   "payable": 0,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 9682,
+     "costInr": 0.15889050000000002,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 5
+    },
+    {
+     "name": "core_policy",
+     "ms": 4484
+    },
+    {
+     "name": "categorise",
+     "ms": 3
+    },
+    {
+     "name": "adjudicate",
+     "ms": 5
+    },
+    {
+     "name": "explain",
+     "ms": 1559,
+     "costInr": 0.010149
+    }
+   ],
+   "fields": {
+    "patient_name": "Prakash Pillai",
+    "admission_date": "2026-11-25",
+    "discharge_date": "2026-11-26",
+    "diagnosis": "Cataract",
+    "total_billed": 114200
+   }
+  },
+  {
+   "claim_id": "CLM041",
+   "status": "ready",
+   "ms": 20054,
+   "cost_inr": 0.15642549999999997,
+   "decision": "query",
+   "payable": 0,
+   "claim_type": "inpatient",
+   "flags": [
+    "total_mismatch"
+   ],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 12765,
+     "costInr": 0.14565599999999998,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 6
+    },
+    {
+     "name": "core_policy",
+     "ms": 5301
+    },
+    {
+     "name": "categorise",
+     "ms": 5
+    },
+    {
+     "name": "adjudicate",
+     "ms": 7
+    },
+    {
+     "name": "explain",
+     "ms": 1923,
+     "costInr": 0.0107695
+    }
+   ],
+   "fields": {
+    "patient_name": "Rekha Menon",
+    "admission_date": "2026-11-01",
+    "discharge_date": "2026-11-04",
+    "diagnosis": "Kidney stones",
+    "total_billed": 81700
+   }
+  },
+  {
+   "claim_id": "CLM042",
+   "status": "ready",
+   "ms": 18332,
+   "cost_inr": 0.18163650000000003,
+   "decision": "approve",
+   "payable": 108200,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 7
+    },
+    {
+     "name": "extract",
+     "ms": 13658,
+     "costInr": 0.17090100000000003,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 5
+    },
+    {
+     "name": "core_policy",
+     "ms": 3496
+    },
+    {
+     "name": "categorise",
+     "ms": 4
+    },
+    {
+     "name": "adjudicate",
+     "ms": 6
+    },
+    {
+     "name": "explain",
+     "ms": 1111,
+     "costInr": 0.0107355
+    }
+   ],
+   "fields": {
+    "patient_name": "Dinesh Naidu",
+    "admission_date": "2026-11-16",
+    "discharge_date": "2026-11-21",
+    "diagnosis": "Inguinal hernia",
+    "total_billed": 108450
+   }
+  },
+  {
+   "claim_id": "CLM043",
+   "status": "ready",
+   "ms": 14983,
+   "cost_inr": 0.17956249999999999,
+   "decision": "partial",
+   "payable": 24000,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 8
+    },
+    {
+     "name": "extract",
+     "ms": 11381,
+     "costInr": 0.1637185,
+     "note": "6 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 6
+    },
+    {
+     "name": "core_policy",
+     "ms": 2343
+    },
+    {
+     "name": "categorise",
+     "ms": 6
+    },
+    {
+     "name": "adjudicate",
+     "ms": 8
+    },
+    {
+     "name": "explain",
+     "ms": 1189,
+     "costInr": 0.015844
+    }
+   ],
+   "fields": {
+    "patient_name": "Rekha Kulkarni",
+    "admission_date": "2026-11-23",
+    "discharge_date": "2026-11-24",
+    "diagnosis": "Cataract",
+    "total_billed": 96400
+   }
+  },
+  {
+   "claim_id": "CLM044",
+   "status": "ready",
+   "ms": 16845,
+   "cost_inr": 0.167552,
+   "decision": "partial",
+   "payable": 68115,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 7
+    },
+    {
+     "name": "extract",
+     "ms": 9485,
+     "costInr": 0.1544705,
+     "note": "6 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 6
+    },
+    {
+     "name": "core_policy",
+     "ms": 5486
+    },
+    {
+     "name": "categorise",
+     "ms": 6
+    },
+    {
+     "name": "adjudicate",
+     "ms": 9
+    },
+    {
+     "name": "explain",
+     "ms": 1798,
+     "costInr": 0.0130815
+    }
+   ],
+   "fields": {
+    "patient_name": "Venkat Pillai",
+    "admission_date": "2026-10-18",
+    "discharge_date": "2026-10-22",
+    "diagnosis": "Typhoid fever",
+    "total_billed": 88400
+   }
+  },
+  {
+   "claim_id": "CLM045",
+   "status": "ready",
+   "ms": 17739,
+   "cost_inr": 0.1485205,
+   "decision": "reject",
+   "payable": 0,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 7
+    },
+    {
+     "name": "extract",
+     "ms": 9636,
+     "costInr": 0.1373175,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 6
+    },
+    {
+     "name": "core_policy",
+     "ms": 6243
+    },
+    {
+     "name": "categorise",
+     "ms": 4
+    },
+    {
+     "name": "adjudicate",
+     "ms": 9
+    },
+    {
+     "name": "explain",
+     "ms": 1789,
+     "costInr": 0.011203000000000001
+    }
+   ],
+   "fields": {
+    "patient_name": "Venkat Iyer",
+    "admission_date": "2026-11-03",
+    "discharge_date": "2026-11-07",
+    "diagnosis": "Kidney stones",
+    "total_billed": 123300
+   }
+  },
+  {
+   "claim_id": "CLM046",
+   "status": "ready",
+   "ms": 15600,
+   "cost_inr": 0.141151,
+   "decision": "partial",
+   "payable": 24000,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 7
+    },
+    {
+     "name": "extract",
+     "ms": 7745,
+     "costInr": 0.1259615,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 6
+    },
+    {
+     "name": "core_policy",
+     "ms": 5590
+    },
+    {
+     "name": "categorise",
+     "ms": 3
+    },
+    {
+     "name": "adjudicate",
+     "ms": 7
+    },
+    {
+     "name": "explain",
+     "ms": 2194,
+     "costInr": 0.015189499999999998
+    }
+   ],
+   "fields": {
+    "patient_name": "Arvind Saxena",
+    "admission_date": "2026-10-03",
+    "discharge_date": "2026-10-04",
+    "diagnosis": "Cataract",
+    "total_billed": 106700
+   }
+  },
+  {
+   "claim_id": "CLM047",
+   "status": "ready",
+   "ms": 13570,
+   "cost_inr": 0.13399400000000003,
+   "decision": "approve",
+   "payable": 72800,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 7731,
+     "costInr": 0.12354750000000002,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 3
+    },
+    {
+     "name": "core_policy",
+     "ms": 4428
+    },
+    {
+     "name": "categorise",
+     "ms": 7
+    },
+    {
+     "name": "adjudicate",
+     "ms": 8
+    },
+    {
+     "name": "explain",
+     "ms": 1338,
+     "costInr": 0.010446500000000001
+    }
+   ],
+   "fields": {
+    "patient_name": "Prakash Agarwal",
+    "admission_date": "2026-11-07",
+    "discharge_date": "2026-11-11",
+    "diagnosis": "Pneumonia",
+    "total_billed": 74050
+   }
+  },
+  {
+   "claim_id": "CLM048",
+   "status": "ready",
+   "ms": 21228,
+   "cost_inr": 0.1606245,
+   "decision": "partial",
+   "payable": 45300,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 6
+    },
+    {
+     "name": "extract",
+     "ms": 8790,
+     "costInr": 0.1502715,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 7
+    },
+    {
+     "name": "core_policy",
+     "ms": 10938
+    },
+    {
+     "name": "categorise",
+     "ms": 8
+    },
+    {
+     "name": "adjudicate",
+     "ms": 10
+    },
+    {
+     "name": "explain",
+     "ms": 1419,
+     "costInr": 0.010353000000000001
+    }
+   ],
+   "fields": {
+    "patient_name": "Lalitha Agarwal",
+    "admission_date": "2026-10-03",
+    "discharge_date": "2026-10-07",
+    "diagnosis": "Pneumonia",
+    "total_billed": 46350
+   }
+  },
+  {
+   "claim_id": "CLM049",
+   "status": "ready",
+   "ms": 137589,
+   "cost_inr": 0.15435150000000003,
+   "decision": "query",
+   "payable": 0,
+   "claim_type": "inpatient",
+   "flags": [
+    "name_age_mismatch"
+   ],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 126633,
+     "costInr": 0.14234950000000002,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 7
+    },
+    {
+     "name": "core_policy",
+     "ms": 9055
+    },
+    {
+     "name": "categorise",
+     "ms": 7
+    },
+    {
+     "name": "adjudicate",
+     "ms": 12
+    },
+    {
+     "name": "explain",
+     "ms": 1817,
+     "costInr": 0.012002000000000002
+    }
+   ],
+   "fields": {
+    "patient_name": "Ramesh Joshi",
+    "admission_date": "2026-11-18",
+    "discharge_date": "2026-11-19",
+    "diagnosis": "Cataract",
+    "total_billed": 109100
+   }
+  },
+  {
+   "claim_id": "CLM050",
+   "status": "ready",
+   "ms": 14812,
+   "cost_inr": 0.11319450000000002,
+   "decision": "partial",
+   "payable": 36400,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 7
+    },
+    {
+     "name": "extract",
+     "ms": 8939,
+     "costInr": 0.10058050000000002,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 7
+    },
+    {
+     "name": "core_policy",
+     "ms": 4024
+    },
+    {
+     "name": "categorise",
+     "ms": 8
+    },
+    {
+     "name": "adjudicate",
+     "ms": 11
+    },
+    {
+     "name": "explain",
+     "ms": 1760,
+     "costInr": 0.012614
+    }
+   ],
+   "fields": {
+    "patient_name": "Arvind Kulkarni",
+    "admission_date": "2026-11-02",
+    "discharge_date": "2026-11-07",
+    "diagnosis": "Typhoid fever",
+    "total_billed": 46600
+   }
+  },
+  {
+   "claim_id": "CLM051",
+   "status": "ready",
+   "ms": 14052,
+   "cost_inr": 0.12800150000000002,
+   "decision": "reject",
+   "payable": 0,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 7
+    },
+    {
+     "name": "extract",
+     "ms": 7616,
+     "costInr": 0.11771650000000002,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 7
+    },
+    {
+     "name": "core_policy",
+     "ms": 3934
+    },
+    {
+     "name": "categorise",
+     "ms": 7
+    },
+    {
+     "name": "adjudicate",
+     "ms": 10
+    },
+    {
+     "name": "explain",
+     "ms": 2423,
+     "costInr": 0.010285
+    }
+   ],
+   "fields": {
+    "patient_name": "Venkat Das",
+    "admission_date": "2026-11-13",
+    "discharge_date": "2026-11-14",
+    "diagnosis": "Cataract",
+    "total_billed": 103600
+   }
+  },
+  {
+   "claim_id": "CLM052",
+   "status": "ready",
+   "ms": 12272,
+   "cost_inr": 0.1241425,
+   "decision": "partial",
+   "payable": 52843,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 6
+    },
+    {
+     "name": "extract",
+     "ms": 7326,
+     "costInr": 0.1119195,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 6
+    },
+    {
+     "name": "core_policy",
+     "ms": 3767
+    },
+    {
+     "name": "categorise",
+     "ms": 7
+    },
+    {
+     "name": "adjudicate",
+     "ms": 11
+    },
+    {
+     "name": "explain",
+     "ms": 1094,
+     "costInr": 0.012223
+    }
+   ],
+   "fields": {
+    "patient_name": "Prakash Menon",
+    "admission_date": "2026-11-16",
+    "discharge_date": "2026-11-21",
+    "diagnosis": "Pneumonia",
+    "total_billed": 66700
+   }
+  },
+  {
+   "claim_id": "CLM053",
+   "status": "ready",
+   "ms": 15287,
+   "cost_inr": 0.146268,
+   "decision": "partial",
+   "payable": 77940,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 7
+    },
+    {
+     "name": "extract",
+     "ms": 8402,
+     "costInr": 0.1344275,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 7
+    },
+    {
+     "name": "core_policy",
+     "ms": 5330
+    },
+    {
+     "name": "categorise",
+     "ms": 8
+    },
+    {
+     "name": "adjudicate",
+     "ms": 12
+    },
+    {
+     "name": "explain",
+     "ms": 1465,
+     "costInr": 0.0118405
+    }
+   ],
+   "fields": {
+    "patient_name": "Sunita Pillai",
+    "admission_date": "2026-10-04",
+    "discharge_date": "2026-10-06",
+    "diagnosis": "Kidney stones",
+    "total_billed": 87450
+   }
+  },
+  {
+   "claim_id": "CLM054",
+   "status": "ready",
+   "ms": 18007,
+   "cost_inr": 0.1932135,
+   "decision": "partial",
+   "payable": 70100,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 7
+    },
+    {
+     "name": "extract",
+     "ms": 12454,
+     "costInr": 0.183396,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 6
+    },
+    {
+     "name": "core_policy",
+     "ms": 4003
+    },
+    {
+     "name": "categorise",
+     "ms": 10
+    },
+    {
+     "name": "adjudicate",
+     "ms": 13
+    },
+    {
+     "name": "explain",
+     "ms": 1461,
+     "costInr": 0.0098175
+    }
+   ],
+   "fields": {
+    "patient_name": "Anita Menon",
+    "admission_date": "2026-11-07",
+    "discharge_date": "2026-11-11",
+    "diagnosis": "Pneumonia",
+    "total_billed": 72900
+   }
+  },
+  {
+   "claim_id": "CLM055",
+   "status": "ready",
+   "ms": 12757,
+   "cost_inr": 0.12113350000000002,
+   "decision": "reject",
+   "payable": 0,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 5
+    },
+    {
+     "name": "extract",
+     "ms": 6247,
+     "costInr": 0.11091650000000002,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 8
+    },
+    {
+     "name": "core_policy",
+     "ms": 4802
+    },
+    {
+     "name": "categorise",
+     "ms": 3
+    },
+    {
+     "name": "adjudicate",
+     "ms": 7
+    },
+    {
+     "name": "explain",
+     "ms": 1634,
+     "costInr": 0.010217000000000002
+    }
+   ],
+   "fields": {
+    "patient_name": "Venkat Menon",
+    "admission_date": "2026-10-04",
+    "discharge_date": "2026-10-10",
+    "diagnosis": "Inguinal hernia",
+    "total_billed": 108900
+   }
+  },
+  {
+   "claim_id": "CLM056",
+   "status": "ready",
+   "ms": 9172,
+   "cost_inr": 0.15471700000000002,
+   "decision": "query",
+   "payable": 99478,
+   "claim_type": "inpatient",
+   "flags": [
+    "duplicate_bill"
+   ],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 6
+    },
+    {
+     "name": "extract",
+     "ms": 7852,
+     "costInr": 0.14173750000000002,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 5
+    },
+    {
+     "name": "core_policy",
+     "ms": 5
+    },
+    {
+     "name": "categorise",
+     "ms": 4
+    },
+    {
+     "name": "adjudicate",
+     "ms": 5
+    },
+    {
+     "name": "explain",
+     "ms": 1245,
+     "costInr": 0.012979500000000001
+    }
+   ],
+   "fields": {
+    "patient_name": "Naveen Menon",
+    "admission_date": "2026-11-07",
+    "discharge_date": "2026-11-11",
+    "diagnosis": "Fracture of radius",
+    "total_billed": 143800
+   }
+  },
+  {
+   "claim_id": "CLM057",
+   "status": "ready",
+   "ms": 15654,
+   "cost_inr": 0.18498550000000005,
+   "decision": "approve",
+   "payable": 95300,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 6
+    },
+    {
+     "name": "extract",
+     "ms": 10840,
+     "costInr": 0.17491300000000004,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 6
+    },
+    {
+     "name": "core_policy",
+     "ms": 3770
+    },
+    {
+     "name": "categorise",
+     "ms": 8
+    },
+    {
+     "name": "adjudicate",
+     "ms": 11
+    },
+    {
+     "name": "explain",
+     "ms": 956,
+     "costInr": 0.010072500000000002
+    }
+   ],
+   "fields": {
+    "patient_name": "Kavita Agarwal",
+    "admission_date": "2026-10-21",
+    "discharge_date": "2026-10-27",
+    "diagnosis": "Acute appendicitis",
+    "total_billed": 96900
+   }
+  },
+  {
+   "claim_id": "CLM058",
+   "status": "ready",
+   "ms": 53192,
+   "cost_inr": 0.13124850000000002,
+   "decision": "partial",
+   "payable": 92422,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 6
+    },
+    {
+     "name": "extract",
+     "ms": 15090,
+     "costInr": 0.11751250000000002,
+     "note": "4 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 9
+    },
+    {
+     "name": "core_policy",
+     "ms": 2962
+    },
+    {
+     "name": "categorise",
+     "ms": 7
+    },
+    {
+     "name": "adjudicate",
+     "ms": 11
+    },
+    {
+     "name": "explain",
+     "ms": 35048,
+     "costInr": 0.013736000000000002
+    }
+   ],
+   "fields": {
+    "patient_name": "Usha Joshi",
+    "admission_date": "2026-10-06",
+    "discharge_date": "2026-10-09",
+    "diagnosis": "Fracture of radius",
+    "total_billed": 131400
+   }
+  },
+  {
+   "claim_id": "CLM059",
+   "status": "ready",
+   "ms": 15944,
+   "cost_inr": 0.17164900000000002,
+   "decision": "reject",
+   "payable": 0,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 8
+    },
+    {
+     "name": "extract",
+     "ms": 9366,
+     "costInr": 0.15897550000000002,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 7
+    },
+    {
+     "name": "core_policy",
+     "ms": 4659
+    },
+    {
+     "name": "categorise",
+     "ms": 7
+    },
+    {
+     "name": "adjudicate",
+     "ms": 10
+    },
+    {
+     "name": "explain",
+     "ms": 1828,
+     "costInr": 0.012673500000000002
+    }
+   ],
+   "fields": {
+    "patient_name": "Arvind Rao",
+    "admission_date": "2026-11-19",
+    "discharge_date": "2026-11-20",
+    "diagnosis": "Cataract",
+    "total_billed": 81250
+   }
+  },
+  {
+   "claim_id": "CLM060",
+   "status": "ready",
+   "ms": 13876,
+   "cost_inr": 0.1326765,
+   "decision": "partial",
+   "payable": 24000,
+   "claim_type": "inpatient",
+   "flags": [],
+   "steps": [
+    {
+     "name": "fetch",
+     "ms": 8
+    },
+    {
+     "name": "extract",
+     "ms": 7628,
+     "costInr": 0.11732550000000001,
+     "note": "5 pages, model google/gemini-2.5-flash-lite"
+    },
+    {
+     "name": "merge",
+     "ms": 7
+    },
+    {
+     "name": "core_policy",
+     "ms": 4393
+    },
+    {
+     "name": "categorise",
+     "ms": 6
+    },
+    {
+     "name": "adjudicate",
+     "ms": 8
+    },
+    {
+     "name": "explain",
+     "ms": 1767,
+     "costInr": 0.015351000000000002
+    }
+   ],
+   "fields": {
+    "patient_name": "Naveen Joshi",
+    "admission_date": "2026-10-12",
+    "discharge_date": "2026-10-13",
+    "diagnosis": "Cataract",
+    "total_billed": 122200
+   }
+  }
+ ]
+}
