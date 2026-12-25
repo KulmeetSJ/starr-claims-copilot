@@ -45,7 +45,7 @@ Tests: `npm test` runs 45 tests including the 31 Dec 2026 / 1 Jan 2027 cut-off a
 | Latency per claim | mean 21.1 s end to end; steps (mean ms): fetch 6, extract 14183, merge 4, core_policy 4690, categorise 4, adjudicate 7, explain 2126 |
 | Failed claims | 0/60 |
 
-Fraud on the 40 unlabelled claims: 9 flagged (2 `duplicate_bill`, 2 `total_mismatch`, 2 `impossible_dates`, 3 `name_age_mismatch`); no gold labels exist for these, so precision/recall there is not claimed. Latency varies with the free-tier gateway: some claims took minutes during rate-limit spells.
+Fraud on the 40 unlabelled claims, from the earlier full run: 9 flagged (2 `duplicate_bill`, 2 `total_mismatch`, 2 `impossible_dates`, 3 `name_age_mismatch`). One of the three name flags, CLM011, was a false alarm that no longer fires after the name-matching fix (the other claims were not re-run); no gold labels exist for these, so precision/recall there is not claimed. Latency varies with the free-tier gateway: some claims took minutes during rate-limit spells.
 
 **Change request M7: before and after.** The 20 gold claims are all 2026 admissions, so their results are identical before and after the change (regression-safe). On our 12 new cases (day-care, non-network, both together, cut-off; expectations computed by hand):
 | | Correct |
