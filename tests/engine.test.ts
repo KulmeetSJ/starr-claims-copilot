@@ -208,3 +208,12 @@ describe("helpers", () => {
     expect(detectClaimType("2027-01-05", "2027-01-07").type).toBe("inpatient");
   });
 });
+
+import { categorizeByKeyword } from "../src/lib/rules/categorize";
+describe("hindi line items", () => {
+  it("categorises common Devanagari bill lines", () => {
+    expect(categorizeByKeyword("कमरा किराया")).toBe("room_rent");
+    expect(categorizeByKeyword("सर्जरी शुल्क")).toBe("surgeon");
+    expect(categorizeByKeyword("दवाइयाँ")).toBe("pharmacy");
+  });
+});

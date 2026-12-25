@@ -40,7 +40,7 @@ Tests: `npm test` runs 45 tests including the 31 Dec 2026 / 1 Jan 2027 cut-off a
 |---|---|
 | Field-level F1 (patient, admission, discharge, diagnosis, total billed), macro | **0.99** (patient 1, admission 1, discharge 0.95, diagnosis 1, total 1) |
 | Payable amount error | mean ₹0; **20/20 exact** |
-| Decision accuracy | **19/20**: the one miss (CLM011) was a false fraud flag from an OCR name slip ("Kulkami"); fixed afterwards with OCR-tolerant name matching (unit-tested), not yet re-run in a full pass |
+| Decision accuracy | **20/20** (re-run on the final code; an earlier run had one miss, CLM011, a false fraud flag from an OCR name slip "Kulkami", fixed with OCR-tolerant name matching) |
 | Cost per claim | **₹0.148** at list prices (free-tier credit covers it in practice) |
 | Latency per claim | mean 21.1 s end to end; steps (mean ms): fetch 6, extract 14183, merge 4, core_policy 4690, categorise 4, adjudicate 7, explain 2126 |
 | Failed claims | 0/60 |
@@ -70,5 +70,5 @@ Storage: Upstash Redis + private Vercel Blob in production; a local JSON file an
 ## Known limits (honest list)
 - **Model access is the free tier** of the Vercel AI Gateway (`gemini-2.5-flash-lite`, `gemini-2.5-flash`, `nova-lite` pool) with a rate limit of a few requests a minute per model. That is why a claim is one batched request and the pool fails over. For production use paid, India-region endpoints (see M1 §5). The live demo is **not** data-resident in India.
 - Highlight boxes come from the model and are approximate; the page link is exact.
-- Handwritten Hindi works through the same vision step but is not separately evaluated (no labelled Hindi set).
+- **Hindi / Devanagari pages.** The extraction prompt reads Devanagari (printed or handwritten), returns names, diagnoses and bill lines in English, converts Devanagari digits and Hindi dates, and keeps the original wording in the page notes. Any page the model tags Hindi/mixed is re-read once with the stronger `gemini-2.5-flash` (the cheap model slipped Devanagari digits: ४५ read as 48, wrong year, wrong total). Hindi keywords are also in the line categoriser. **Evidence is thin:** the 60-claim pack has no Hindi pages that I found (17 sampled phone photos were all English, 9 of them handwritten), so I tested on one synthetic printed Devanagari bill I rendered (`scripts/hindi_check.ts`): the strong model read name, dates, diagnosis, lines and total correctly 2/2 times; the cheap model read it correctly once and wrong once. True Hindi *handwriting* is untested.
 - No login on the workbench (demo). Production needs SSO and role checks.

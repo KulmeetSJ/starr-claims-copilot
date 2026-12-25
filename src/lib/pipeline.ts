@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { getStore } from "./store";
 import { putFile, getFile } from "./files";
 import { extractPdfJpegs, sniff } from "./ingest/pdf";
-import { classifyLines, extractClaimPages, extractPage } from "./ingest/extract";
+import { HINDI_POOL, classifyLines, extractClaimPages, extractPage } from "./ingest/extract";
 import type { PageExtraction } from "./ingest/schema";
 import { adjudicate, ageAt } from "./rules/engine";
 import { categorizeByKeyword } from "./rules/categorize";
@@ -169,6 +169,16 @@ async function process(c: ClaimRecord) {
     }
     docs.push({ page: b.ref.n, fileName: b.ref.fileName, data });
     c.progress = { step: "extract", done: docs.length, total: blobs.length };
+  }
+  // Hindi / mixed pages: re-read once with the stronger model (the cheap model slips Devanagari digits and names).
+  for (const d of docs.filter((x) => /hindi|mixed|devanagari/i.test(x.data.language))) {
+    const src = blobs.find((b) => b.ref.n === d.page)!;
+    try {
+      const one = await extractPage(src.data, src.mediaType, HINDI_POOL());
+      cost += one.usage.costInr;
+      d.data = one.data;
+      c.notes.push(`page ${d.page}: Hindi text, re-read with ${one.model}`);
+    } catch { c.notes.push(`page ${d.page}: Hindi re-read failed, kept first read`); }
   }
   // Multi-page batch reads can slip a digit. If a bill's lines do not add up to its printed total, re-read
   // that single page on its own and keep the read that agrees with the printed total (or the focused re-read).
